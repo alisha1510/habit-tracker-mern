@@ -4,6 +4,6 @@ export function validate({ name, description }) {
   const trimmed = name.trim()
   if (trimmed.length < 2) errors.name = 'Name must be at least 2 characters'
   else if (trimmed.length > 60) errors.name = 'Name must be at most 60 characters'
-  if (description.length > 200) errors.description = 'Description must be at most 200 characters'
+  if (description.trim().length > 200) errors.description = 'Description must be at most 200 characters'
   return errors
 }

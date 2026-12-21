@@ -177,3 +177,34 @@ After deleting a habbit:
 
 ## How I used Code0
 
+### Task 1: Understanding the habit completion flow
+- **What I asked:** Trace what happens when I tick a habit as done, from HabitCard.jsx to MongoDB, without changing code.
+- **How it helped:** It listed the path from the React component through App.jsx, api.js, the Vite proxy, the Express route, the controller and the Mongoose model.
+- **What I verified:** I checked the route and toggleCompletion in the code. I also noticed that server.js and app.js run at startup, not on every click.
+- **Outcome:** I can explain the full request flow. No code was changed.
+
+![Code0 tracing the toggle flow](docs/screenshots/code0-trace.png)
+
+### Task 2: Status code for large requests
+- **What I asked:** What status an oversized request returns, and to plan a fix.
+- **How it helped:** It found the API returned 500 instead of 413 and planned the fix.
+- **What I verified:** I checked errorHandler.js and ran the existing tests.
+- **Outcome:** I added the 413 handling myself.
+
+![Code0 plan for the 413 fix](docs/screenshots/code0-413-plan.png)
+
+### Task 3: Description validation mismatch
+- **What I asked:** Whether frontend and backend description rules match.
+- **How it helped:** It compared validation.js with the Mongoose model.
+- **What I verified:** I checked both files and ran the existing tests.
+- **Outcome:** The frontend now trims before checking the length.
+
+![Code0 finding the validation mismatch](docs/screenshots/code0-validation.png)
+
+### Task 4: Repeated clicks
+- **What I asked:** What happens if a habit day is clicked twice quickly.
+- **How it helped:** It explained how the two requests can overlap.
+- **What I verified:** I checked toggleCompletion, which reads the habit before updating it.
+- **Outcome:** Noted as a known limitation
+
+![Code0 explaining the double click issue](docs/screenshots/code0-double-click.png)
