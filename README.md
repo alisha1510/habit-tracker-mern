@@ -177,26 +177,3 @@ After deleting a habbit:
 
 ## How I used Code0
 
-The first version of the project structure and code was generated with an AI assistant (Claude). I read through it, ran it, tested it, and then used the Code0 extension in VS Code for the work below. [Edit this so it's accurate for you.]
-
-Overall: [2 or 3 sentences in your own words. Which parts of the work did you use Code0 for, what worked well, what didn't?]
-
-1. [Task, for example: understanding the streak logic]
-   - What I asked Code0: 
-   - How it helped: 
-   - What I checked myself: 
-   - Result: 
-
-2. [Task, for example: adding a small feature]
-   - What I asked Code0: 
-   - How it helped: 
-   - What I checked myself: 
-   - Result: 
-
-3. [Task, for example: finding and fixing a bug, or writing tests]
-   - What I asked Code0: 
-   - How it helped: 
-   - What I checked myself: 
-   - Result: 
-
-[Add a 4th and 5th if you used it more. Delete these square-bracket notes when you're done.]
